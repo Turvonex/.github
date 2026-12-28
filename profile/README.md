@@ -1,8 +1,8 @@
-# Torvunex
+# Turvonex
 
 **Engineering software that scales cleanly.**
 
-Torvunex is a software engineering company based in Dhaka, Bangladesh. We design and build resilient infrastructure, predictable interfaces, and focused tools for engineering teams.
+Turvonex is a software engineering company based in Dhaka, Bangladesh. We design and build resilient infrastructure, predictable interfaces, and focused tools for engineering teams.
 
 ---
 
