@@ -16,6 +16,5 @@ Turvonex is a software engineering company based in Dhaka, Bangladesh. We design
 
 ### Links
 
-- Website: [torvunex.com](https://torvunex.com)
-- Docs & Tools: [torvunex.dev](https://torvunex.dev)
-- Contact: [hello@torvunex.com](mailto:hello@torvunex.com)
+- Website: [turvonex.github.io](https://turvonex.github.io)
+- Contact: [shafinahshan@gmail.com](mailto:shafinahshan@gmail.com)
