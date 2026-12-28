@@ -1,20 +1,16 @@
-# Turvonex
+<a href="https://turvonex.github.io"><img src="./cards/banner.svg" width="100%" alt="Turvonex. Engineering software that scales cleanly."/></a>
 
-**Engineering software that scales cleanly.**
+### What we're building
 
-Turvonex is a software engineering company based in Dhaka, Bangladesh. We design and build resilient infrastructure, predictable interfaces, and focused tools for engineering teams.
+<a href="https://github.com/Turvonex/BackStack"><img src="./cards/backstack.svg" width="100%" alt="BackStack: learn backend by building a real server, then test it from your own terminal"/></a>
+<a href="https://github.com/Turvonex/BackStack"><img src="./cards/btn-repo.svg" width="90" alt="BackStack repo"/></a><a href="https://back-stack.vercel.app"><img src="./cards/btn-live.svg" width="134" alt="BackStack live site"/></a>
 
----
+### What we work on
 
-### What we build
-
-- **Backend Systems** — Fault-tolerant services, data pipelines, and low-latency runtimes built for predictable performance under load.
-- **API Architecture** — Cleanly versioned contracts, strict schema validation, and high-throughput gateways designed for long-term maintainability.
-- **Developer Tooling** — Fast CLIs, local-first workflows, and observable SDKs that remove friction from daily engineering.
-
----
+- **Backend systems:** fault-tolerant services, data pipelines and low-latency runtimes.
+- **API architecture:** versioned contracts, strict validation and gateways built to last.
+- **Developer tooling:** fast CLIs and local-first workflows.
 
 ### Links
 
-- Website: [turvonex.github.io](https://turvonex.github.io)
-- Contact: [shafinahshan@gmail.com](mailto:shafinahshan@gmail.com)
+[Website](https://turvonex.github.io) | [Contact](mailto:shafinahshan@gmail.com)
